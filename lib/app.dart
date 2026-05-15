@@ -353,7 +353,7 @@ class MamaHealthApp extends ConsumerWidget {
           brightness: Brightness.light,
         ),
         textTheme: GoogleFonts.nunitoTextTheme(),
-        cardTheme: CardTheme(
+        cardTheme: CardThemeData(
           elevation: 1,
           shape: RoundedRectangleBorder(
             borderRadius: BorderRadius.circular(12),
